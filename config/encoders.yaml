@@ -1,0 +1,8 @@
+/virtual_robot_encoders:
+  ros__parameters:
+    source_ticks_per_rev: 4096
+    output_ticks_per_rev: 4096
+    left_direction: 1
+    right_direction: 1
+    left_joint_name: left_wheel_joint
+    right_joint_name: right_wheel_joint
